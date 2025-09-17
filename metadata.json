@@ -1,0 +1,5 @@
+{
+  "name": "Secure File Vault",
+  "description": "A client-side application to securely encrypt and decrypt files using AES-GCM encryption. All operations are performed locally in your browser for maximum privacy.",
+  "requestFramePermissions": []
+}
